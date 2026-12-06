@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.obj
+*.dsym
+main
+build/
+cmake-build-*/
+.cache/

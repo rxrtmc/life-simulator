@@ -1,0 +1,77 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "configure debug",
+            "type": "shell",
+            "command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug",
+            "windows": {
+                "command": "cmake -S . -B build -G \"MinGW Makefiles\" -DCMAKE_BUILD_TYPE=Debug",
+                "options": {
+                    "env": {
+                        "PATH": "C:/raylib/w64devkit/bin;${env:PATH}"
+                    }
+                }
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "build debug",
+            "type": "shell",
+            "dependsOn": [
+                "configure debug"
+            ],
+            "command": "cmake --build build -j",
+            "windows": {
+                "options": {
+                    "env": {
+                        "PATH": "C:/raylib/w64devkit/bin;${env:PATH}"
+                    }
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "configure release",
+            "type": "shell",
+            "command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release",
+            "windows": {
+                "command": "cmake -S . -B build -G \"MinGW Makefiles\" -DCMAKE_BUILD_TYPE=Release",
+                "options": {
+                    "env": {
+                        "PATH": "C:/raylib/w64devkit/bin;${env:PATH}"
+                    }
+                }
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "build release",
+            "type": "shell",
+            "dependsOn": [
+                "configure release"
+            ],
+            "command": "cmake --build build -j",
+            "windows": {
+                "options": {
+                    "env": {
+                        "PATH": "C:/raylib/w64devkit/bin;${env:PATH}"
+                    }
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}
