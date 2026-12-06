@@ -58,8 +58,8 @@ cmake --build build -j
 
 Setelah selesai, jalankan program dari **root folder proyek** (agar aset di `assets/` dan `font/` terbaca):
 
-- Windows: `.\build\StudentSurvival.exe`
-- Linux / macOS: `./build/StudentSurvival`
+- Windows: `.\release\StudentSurvival.exe`
+- Linux / macOS: `./release/StudentSurvival`
 
 ---
 

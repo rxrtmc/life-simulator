@@ -5,7 +5,7 @@
       "name": "Debug",
       "type": "cppdbg",
       "request": "launch",
-      "program": "${workspaceFolder}/build/StudentSurvival",
+      "program": "${workspaceFolder}/release/StudentSurvival",
       "args": [],
       "stopAtEntry": false,
       "cwd": "${workspaceFolder}",
@@ -20,7 +20,7 @@
         }
       ],
       "windows": {
-        "program": "${workspaceFolder}/build/StudentSurvival.exe",
+        "program": "${workspaceFolder}/release/StudentSurvival.exe",
         "miDebuggerPath": "C:/raylib/w64devkit/bin/gdb.exe"
       },
       "osx": {
@@ -40,10 +40,10 @@
       "cwd": "${workspaceFolder}",
       "environment": [],
       "externalConsole": false,
-      "program": "${workspaceFolder}/build/StudentSurvival",
+      "program": "${workspaceFolder}/release/StudentSurvival",
       "MIMode": "gdb",
       "windows": {
-        "program": "${workspaceFolder}/build/StudentSurvival.exe",
+        "program": "${workspaceFolder}/release/StudentSurvival.exe",
         "miDebuggerPath": "C:/raylib/w64devkit/bin/gdb.exe"
       },
       "osx": {
