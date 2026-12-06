@@ -4,7 +4,7 @@
 *.dsym
 main
 build/
-release/
+output/
 reference/
 cmake-build-*/
 .cache/
